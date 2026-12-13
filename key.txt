@@ -3,6 +3,4 @@ vless://a57bec24-8e31-4abc-8040-7c24e987404e@179.254.130.78:2053?encryption=none
 vless://8deab37b-bbd4-4f67-a90e-6fa639cc3068@179.254.130.149:2053?encryption=none&security=tls&type=xhttp&host=stream.flagman.click&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&fp=chrome&alpn=h2&sni=179.254.130.149#🇸🇪 Sweden (1gbit/s)
 vless://abc92f10-c9b8-4f58-bd32-5db5f1187f53@us-huie6wh7.sova.toys:443?encryption=none&security=tls&type=tcp&fp=firefox&alpn=h2%2Chttp%2F1.1&sni=us-huie6wh7.sova.toys#🇺🇸 USA (1gbit/s)
 vless://abc92f10-c9b8-4f58-bd32-5db5f1187f53@ru-ra8da6jj.sova.toys:443?encryption=none&flow=xtls-rprx-vision&security=tls&type=tcp&fp=firefox&alpn=h2%2Chttp%2F1.1&sni=ru-ra8da6jj.sova.toys#🇷🇺 Russia (1gbit/s)
-vless://abc92f10-c9b8-4f58-bd32-5db5f1187f53@api-11.maxcdn.lc:443?encryption=none&security=reality&type=grpc&serviceName=google.storage.v2.Storage&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&fp=firefox&sni=api-11.maxcdn.lc&sid=70c20a2f5a7d542e#🇪🇺 LTE 1 (100mbit/s)
-vless://abc92f10-c9b8-4f58-bd32-5db5f1187f53@api-12.maxcdn.cx:443?encryption=none&security=reality&type=grpc&serviceName=google.storage.v2.Storage&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&fp=firefox&sni=api-12.maxcdn.cx&sid=70c20a2f5a7d542e#🇪🇺 LTE 2 (100mbit/s)
-vless://abc92f10-c9b8-4f58-bd32-5db5f1187f53@api-13.maxcdn.lc:443?encryption=none&security=reality&type=grpc&serviceName=google.storage.v2.Storage&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&fp=firefox&sni=api-13.maxcdn.lc&sid=70c20a2f5a7d542e#🇪🇺 LTE 3 (100mbit/s)
+
